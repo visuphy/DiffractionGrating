@@ -8,7 +8,7 @@ Experience the simulator live at: **[visuphy.github.io/DiffractionGrating](https
 
 ## Screenshot
 
-![Screenshot of the Diffraction Grating Simulator](Screenshot.png)
+![Screenshot of the Diffraction Grating Simulator](Screenshot.webp)
 
 ## Features
 
