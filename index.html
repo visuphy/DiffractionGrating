@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Diffraction Grating Simulator - Introduction</title>
-    <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/visuphy/visuphy.github.io/refs/heads/main/favicon.png">
+    <link rel="icon" type="image/png" href="/favicon.png">
 
-    <!-- Font Awesome CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" />
+    <!-- Font Awesome icons -->
+    <link rel="stylesheet" href="/assets/fontawesome-6.1.1/css/all.min.css" />
 
     <!-- Intro Page Styles -->
     <link rel="stylesheet" href="intro_style.css">
@@ -72,6 +72,8 @@
         <!-- Comments Section -->
         <section class="comments-section">
             <h2>Comments & Feedback</h2>
+            <!-- Inactive until the visitor clicks "Show comments" (see /layout.js). -->
+            <template class="comments-embed">
             <script src="https://giscus.app/client.js"
         data-repo="visuphy/DiffractionGrating"
         data-repo-id="R_kgDOPnb5sQ"
@@ -87,6 +89,7 @@
         crossorigin="anonymous"
         async>
 </script>
+            </template>
             <noscript>Please enable JavaScript to view the comments powered by Giscus.</noscript>
         </section>
 
